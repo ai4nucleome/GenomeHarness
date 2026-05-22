@@ -2,13 +2,7 @@
 
 GenomeHarness is an agent-facing fine-tuning search harness for genomic foundation models. It is designed for Codex/OpenCode-style interactive agents: the agent makes scientific proposal decisions, while the Python harness executes trials, enforces protocol safety, records state, schedules GPUs, and renders reports.
 
-The current official search mode:
-
-- full-data validation trials during search
-- raw validation MCC as the search reward
-- async UCT parent selection with 4 logical search slots by default
-- durable runner, SQLite state, and resumable agent decision points
-- held-out test access only after the recipe is frozen
+![](./figs/fig1.png)
 
 ## Repository Layout
 
@@ -143,6 +137,9 @@ The agent should:
 8. continue until `DONE`, `FAILED`, or required user authorization
 
 For an NT sequential suite, ask for `nt-suite`. Do not use bare `nt`; in this project `nt` can also refer to model naming and is intentionally ambiguous.
+
+![](./figs/fig3.png)
+![](./figs/fig4.png)
 
 ## Manual CLI Quick Start
 
