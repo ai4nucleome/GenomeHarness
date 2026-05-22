@@ -1,0 +1,33 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.venv/
+venv/
+
+# GenomeHarness runtime artifacts
+runs/
+reports/
+campaigns/
+*.sqlite
+state.sqlite
+checkpoint*/
+checkpoints/
+trainer_state.json
+log_history.json
+metrics.json
+stdout.log
+stderr.log
+
+# Data and model payloads should be supplied by users, not committed.
+data/benchmarks/raw/
+data/benchmarks/processed/
+models/
+
+# Local/editor noise
+.DS_Store
+.cache/
+tmp/

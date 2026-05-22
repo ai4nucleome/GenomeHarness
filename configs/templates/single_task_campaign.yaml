@@ -1,0 +1,24 @@
+# Template for a single GenomeHarness task campaign.
+# Replace paths before use.
+
+model: /path/to/models/DNABERT-2-117M
+benchmark: nt/H2AFZ
+benchmark_root: /path/to/benchmarks
+runs_dir: /path/to/runs
+
+search_mode: full_l3_async
+search_active_wall_time_cap: 1h
+search_max_trials: 200
+max_search_gpus: 4
+search_max_parallel_trials: 4
+target_active_search_slots: 4
+
+primary_metric: MCC
+search_seed: 42
+confirmation_seeds: [42, 43, 44]
+final_test: true
+
+gpus: auto
+min_free_gpu_memory_mb: 24000
+reserve_gpu_memory_mb: 4000
+cleanup_checkpoints_after_report: true

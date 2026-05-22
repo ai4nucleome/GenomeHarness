@@ -1,0 +1,7 @@
+{
+  "model_id": "DNABERT-2-117M",
+  "model_name_or_path": "/path/to/models/DNABERT-2-117M",
+  "model_family": "dna_sequence_classifier",
+  "trust_remote_code": true,
+  "notes": "Replace model_name_or_path with a local Hugging Face model directory or model id."
+}

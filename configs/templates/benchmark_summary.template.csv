@@ -1,0 +1,4 @@
+benchmark,source_dataset,task,split,source_split,path,rows,sha256
+nt,InstaDeepAI/nucleotide_transformer_downstream_tasks_revised,H2AFZ,train,train,/path/to/benchmarks/processed/nt/tasks/H2AFZ/train.csv,27000,<sha256>
+nt,InstaDeepAI/nucleotide_transformer_downstream_tasks_revised,H2AFZ,validation,train,/path/to/benchmarks/processed/nt/tasks/H2AFZ/validation.csv,3000,<sha256>
+nt,InstaDeepAI/nucleotide_transformer_downstream_tasks_revised,H2AFZ,test,test,/path/to/benchmarks/processed/nt/tasks/H2AFZ/test.csv,3000,<sha256>
